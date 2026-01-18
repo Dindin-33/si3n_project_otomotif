@@ -1,0 +1,75 @@
+/* RESET BODY */
+body {
+  margin: 0;
+  padding: 0;
+}
+
+/* HOME SECTION */
+#home {
+  margin: 0;
+  padding: 0;
+}
+
+/* NAVBAR DI ATAS SLIDER */
+.navbar {
+  background: rgba(0,0,0,0.6); /* biar keliatan di atas foto */
+}
+
+/* SLIDER - DESKTOP */
+#homeCarousel,
+#homeCarousel .carousel-inner,
+#homeCarousel .carousel-item,
+#homeCarousel .carousel-item img {
+  height: 100vh;
+}
+
+#homeCarousel .carousel-item img {
+  object-fit: cover;
+}
+
+
+/* SUBMENU */
+.dropdown-submenu {
+  position: relative;
+}
+
+.dropdown-submenu > .dropdown-menu {
+  display: none;
+  position: absolute;
+  top: 0;
+  left: 100%;
+  margin-left: 0.1rem;
+}
+
+.dropdown-submenu.show > .dropdown-menu {
+  display: block;
+}
+
+/* RESPONSIVE HP */
+@media (max-width: 991px) {
+  .dropdown-submenu > .dropdown-menu {
+    position: static;
+    margin-left: 0;
+  }
+}
+
+
+.card-img-top {
+  height: 200px;        /* tinggi seragam */
+  object-fit: contain; /* gambar utuh, tidak kepotong */
+  padding: 10px;
+}
+
+@media (max-width: 768px) {
+  #homeCarousel,
+  #homeCarousel .carousel-inner,
+  #homeCarousel .carousel-item,
+  #homeCarousel .carousel-item img {
+    height: 60vh;        /* jangan 100vh */
+  }
+
+  #homeCarousel .carousel-item img {
+    object-fit: contain; /* stop zoom */
+    background-color: #000;
+  }
+}

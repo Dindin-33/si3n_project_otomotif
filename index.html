@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Website Otomotif</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-dark position-absolute top-0 w-100 z-3">
+  <div class="container">
+    <a class="navbar-brand" href="#">AHM</a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+
+        <!-- Home -->
+        <li class="nav-item">
+          <a class="nav-link active" href="index.html">Home</a>
+        </li>
+
+        <!-- Product -->
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">
+            Product
+          </a>
+          <ul class="dropdown-menu">
+
+           <!-- Motor -->
+<li class="dropdown-submenu">
+  <a class="dropdown-item submenu-toggle d-flex justify-content-between align-items-center" href="#">
+    Motor
+    <span>›</span>
+  </a>
+  <ul class="dropdown-menu">
+    <li><a class="dropdown-item" href="motor-harian.html">Harian</a></li>
+    <li><a class="dropdown-item" href="motor-sport.html">Sport</a></li>
+    <li><a class="dropdown-item" href="motor-listrik.html">Listrik</a></li>
+  </ul>
+</li>
+
+
+            <!-- Accessories -->
+            <li>
+              <a class="dropdown-item" href="aksesoris.html">Accessories</a>
+            </li>
+
+          </ul>
+        </li>
+
+        <!-- About Us -->
+        <li class="nav-item">
+          <a class="nav-link" href="about.html">About Us</a>
+        </li>
+
+        <!-- Contact -->
+        <li class="nav-item">
+          <a class="nav-link" href="contact.html">Contact</a>
+        </li>
+
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- HOME SLIDER -->
+<section id="home">
+  <div id="homeCarousel" class="carousel slide" data-bs-ride="carousel">
+
+    <!-- Indicator (bulat kecil di bawah) -->
+    <div class="carousel-indicators">
+      <button type="button" data-bs-target="#homeCarousel" data-bs-slide-to="0" class="active"></button>
+      <button type="button" data-bs-target="#homeCarousel" data-bs-slide-to="1"></button>
+      <button type="button" data-bs-target="#homeCarousel" data-bs-slide-to="2"></button>
+    </div>
+
+    <!-- Slide -->
+    <div class="carousel-inner">
+
+      <div class="carousel-item active">
+        <img src="img/h1.webp" class="d-block w-95" alt="Motor Honda 1">
+      </div>
+
+      <div class="carousel-item">
+        <img src="img/h2.webp" class="d-block w-95" alt="Motor Honda 2">
+      </div>
+
+      <div class="carousel-item">
+        <img src="img/h3.webp" class="d-block w-95" alt="Motor Honda 3">
+      </div>
+
+    </div>
+
+    <!-- Panah kiri kanan -->
+    <button class="carousel-control-prev" type="button" data-bs-target="#homeCarousel" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon"></span>
+    </button>
+
+    <button class="carousel-control-next" type="button" data-bs-target="#homeCarousel" data-bs-slide="next">
+      <span class="carousel-control-next-icon"></span>
+    </button>
+
+  </div>
+</section>
+
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+<!-- Custom JS -->
+<script src="script.js"></script>
+
+<!-- HEADER -->
+<section class="text-center p-5 bg-light">
+    <h2 class="fw-bold">Top 4 Motor Favorit</h2>
+</section>
+
+<!-- PRODUK -->
+<section class="container my-5">
+    <div class="row g-4">
+
+        <div class="col-md-3">
+            <div class="card h-100 text-center">
+                <img src="img/m1.webp" class="card-img-top">
+                <div class="card-body">
+                    <h5 class="card-title">Genio</h5>
+                    <p>Harga mulai</p>
+                    <strong>Rp. 20.075.000</strong>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-3">
+            <div class="card h-100 text-center">
+                <img src="img/m2.webp" class="card-img-top">
+                <div class="card-body">
+                    <h5 class="card-title">Scoopy</h5>
+                    <p>Harga mulai</p>
+                    <strong>Rp. 22.876.000</strong>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-3">
+            <div class="card h-100 text-center">
+                <img src="img/m3.webp" class="card-img-top">
+                <div class="card-body">
+                    <h5 class="card-title">Vario 125</h5>
+                    <p>Harga mulai</p>
+                    <strong>Rp. 24.410.000</strong>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-3">
+            <div class="card h-100 text-center">
+                <img src="img/m4.webp" class="card-img-top">
+                <div class="card-body">
+                    <h5 class="card-title">Vario 125 Street</h5>
+                    <p>Harga mulai</p>
+                    <strong>Rp. 26.499.000</strong>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<footer class="simple-footer text-center">
+  <p>© 2026 AHM. Kelompok Otomotif.</p>
+</footer>
+
+
+</body>
+</html>
